@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Content Posting Optimizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📊 Content Posting Optimizer</h1>
+
+    <div class="form">
+      <label>Engagement Score (0–100)</label>
+      <input type="number" id="engagement" placeholder="e.g. 75">
+
+      <label>Platform Activity</label>
+      <select id="activity">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <label>Content Type</label>
+      <select id="content">
+        <option value="normal">Normal</option>
+        <option value="trending">Trending</option>
+        <option value="time-sensitive">Time Sensitive</option>
+      </select>
+
+      <button onclick="optimize()">Optimize 🚀</button>
+    </div>
+
+    <div class="result" id="result">
+      <h2>Results</h2>
+      <p id="platform"></p>
+      <p id="time"></p>
+      <p id="strategy"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
